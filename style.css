@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(
+    to bottom,
+    #272e5a 0%,
+    #272e5a 50%,
+    white 50%,
+    white 100%
+  );
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.header h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.header p {
+  color: #dedcdc;
+  font-size: 1em;
+  max-width: 400px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.section-card {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 50px;
+}
+
+.card {
+  background-color: white;
+  width: 280px;
+  box-shadow: 0 10px 30px rgb(4, 4, 4);
+  position: relative;
+  cursor: pointer;
+  transition: all, ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 35px;
+}
+
+.card.selected {
+  border: 3px solid #039be5;
+}
+
+.card-header {
+  background-color: #3c4252;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-title {
+  color: white;
+  font-size: 1em;
+  text-transform: uppercase;
+}
+
+.card-price {
+  padding: 20px 30px;
+  text-align: center;
+  border-bottom: 1px solid black;
+}
+
+.price {
+  font-size: 3em;
+  font-weight: 300;
+  padding: 20px;
+}
+
+.currency {
+  color: #333;
+  vertical-align: top;
+  font-size: 0.5em;
+}
+
+.priode {
+  font-size: 0.5em;
+  color: #333;
+}
+
+.card-feature {
+  padding: 20px 30px;
+}
+
+.feature {
+  color: #666;
+  font-size: 1em;
+}
+
+.feature-value {
+  font-weight: 500;
+  color: #666;
+}
+
+.card-action {
+  padding: 20px;
+}
+
+.btn-buy {
+  width: 100%;
+  padding: 10px;
+  background: #039be5;
+  border-style: none;
+  font-size: 1em;
+  cursor: pointer;
+  color: white;
+}
+
+.faq-card {
+  padding: 50px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.faq-title {
+  text-align: center;
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 50px;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 30px;
+}
+
+.faq-item h1 {
+  font-size: 1.5em;
+  color: #333;
+  font-weight: 600;
+}
+
+.faq-item p {
+  color: #666;
+}
+
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: green;
+  color: white;
+  width: 200px;
+  padding: 10px;
+  margin: 0 auto;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.notification.show {
+  transform: translateX(0);
+}
